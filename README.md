@@ -1,6 +1,6 @@
 # HR Analytics Dashboard: Case Study
 
-**Proof of concept · Personal project · Shahad Ahmed**
+**Proof of concept · Personal project**
 
 ## Overview
 A Power BI case study built on simulated HR data. It explores workforce readiness, attrition patterns, employee risk indicators and seasonal workforce pressure, to show how a dashboard can support workforce planning and operational decisions.
